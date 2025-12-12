@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Survey</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&family=Pacifico&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div id="login-overlay">
+      <div class="login-box-segment">
+        <h2>WELCOME</h2>
+        <p
+          style="
+            font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman',
+              serif;
+          "
+        >
+          Please log in or continue as a guest
+        </p>
+
+        <form id="login-form-segment">
+          <div class="input-group-segment">
+            <label
+              for="username-segment"
+              style="
+                font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial,
+                  sans-serif;
+              "
+              >Username :</label
+            >
+            <input type="text" id="username-segment" name="username" required />
+          </div>
+          <div class="input-group-segment">
+            <label
+              for="password-segment"
+              style="
+                font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial,
+                  sans-serif;
+              "
+              >Password :</label
+            >
+            <input
+              type="password"
+              id="password-segment"
+              name="password"
+              required
+            />
+          </div>
+          <button type="submit" class="btn-segment primary">Login</button>
+        </form>
+
+        <div
+          class="divider-segment"
+          style="
+            font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande',
+              'Lucida Sans', Arial, sans-serif;
+          "
+        >
+          <span>OR</span>
+        </div>
+
+        <button id="guest-btn-segment" class="btn-segment secondary">
+          Continue as Guest !
+        </button>
+      </div>
+    </div>
+
+    <main id="page-content" class="content-hidden">
+      <div class="survey-container">
+        <div class="survey-header">
+          <h1 style="color: rgb(12, 233, 214)">Tell Us About Yourself💝</h1>
+          <p style="color: rgba(213, 216, 39, 0.877)">
+            Your feedback helps us to improve our user experiences😇.
+          </p>
+        </div>
+
+        <form id="surveyForm">
+          <!-- 1 -->
+          <fieldset class="form-section">
+            <legend>Kuch Aapke baare mein🫣!</legend>
+            <div class="form-group">
+              <label for="name">Full Name</label>
+              <input
+                type="text"
+                id="name"
+                name="name"
+                placeholder="e.g., Jethalal Champaklal Gada"
+                required
+              />
+            </div>
+            <div class="form-group">
+              <label for="name">Father's Name</label>
+              <input
+                type="text"
+                id="fathername"
+                name="name"
+                placeholder="e.g.,Chapaklal Jayantilal Gada"
+                required
+              />
+            </div>
+            <div class="form-group">
+              <label for="dob">Date of Birth</label>
+              <input
+                type="date"
+                id="dob"
+                name="dob"
+                min="1900-01-01"
+                max="2025-12-31"
+                required
+              />
+            </div>
+            <div class="form-group">
+              <label for="address">Address</label>
+              <textarea
+                id="address"
+                name="address"
+                rows="3"
+                placeholder="e.g.,Gokuldham Co. Op. Society, Powdergali, Goregaon East, Mumbai"
+                required
+              ></textarea>
+            </div>
+          </fieldset>
+
+          <!--2-->
+          <fieldset class="form-section">
+            <legend>Aur Thoda Aapke Baare Mein🥹!</legend>
+            <div class="form-group">
+              <label for="qualification">Highest Qualification</label>
+              <select id="qualification" name="qualification" required>
+                <option value="" disabled selected>
+                  Select your qualification
+                </option>
+                <option value="high-school">High School</option>
+                <option value="bachelors">BSc Degree</option>
+                <option value="masters">MSc Degree</option>
+                <option value="phd">PhD</option>
+                <option value="other">Other</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="collegeName">College Name:</label>
+              <input
+                type="text"
+                id="college"
+                name="collegeName"
+                placeholder="Enter Your College Name !"
+                required
+              />
+            </div>
+            <div class="form-group">
+              <label for="hobby">Primary Hobby</label>
+              <input
+                type="text"
+                id="hobby"
+                name="hobby"
+                placeholder="e.g., Chai,Jalebi Phapda,Sona "
+                required
+              />
+            </div>
+
+            <div class="form-group radio-group">
+              <label>Do you own a laptop?</label>
+              <div>
+                <input
+                  type="radio"
+                  id="laptopYes"
+                  name="hasLaptop"
+                  value="yes"
+                  required
+                />
+                <label for="laptopYes" class="radio-label">Yes</label>
+                <input
+                  type="radio"
+                  id="laptopNo"
+                  name="hasLaptop"
+                  value="no"
+                  required
+                />
+                <label for="laptopNo" class="radio-label">No</label>
+              </div>
+            </div>
+          </fieldset>
+
+          <!-- 3-->
+          <fieldset class="form-section">
+            <legend>Aur Thodi Si Jankari Bas🧐!</legend>
+            <div class="form-group">
+              <label for="income">Annual Income(Self/Parents)</label>
+              <input
+                type="number"
+                id="income"
+                name="income"
+                placeholder="e.g., 7000000"
+                min="0"
+                required
+              />
+            </div>
+            <div class="input-row">
+              <div class="form-group">
+                <label for="height">Height (cm)</label>
+                <input
+                  type="number"
+                  id="height"
+                  name="height"
+                  placeholder="e.g., 175"
+                  required
+                />
+              </div>
+              <div class="form-group">
+                <label for="weight">Weight (kg)</label>
+                <input
+                  type="number"
+                  id="weight"
+                  name="weight"
+                  placeholder="e.g., 89"
+                  required
+                />
+              </div>
+            </div>
+          </fieldset>
+
+          <!-- 4 -->
+          <fieldset class="form-section">
+            <legend>Aakhri🙂</legend>
+            <div class="form-group">
+              <label for="email">Email ID</label>
+              <input
+                type="text"
+                id="email"
+                name="email"
+                placeholder="e.g.,jethalal70@gmail.com"
+                required
+              />
+            </div>
+            <br />
+            <div class="form-group">
+              <label for="photo">Upload a Photo (Optional)</label>
+              <div class="file-input-wrapper">
+                <input
+                  type="file"
+                  id="photo"
+                  name="photo"
+                  class="file-input"
+                  accept="image/*"
+                />
+                <label for="photo" class="file-input-label"
+                  >Choose a file...</label
+                >
+                <span id="fileName" class="file-name">No file selected</span>
+              </div>
+            </div>
+            <br />
+            <div class="form-group">
+              <label for="feedback">kuch Feedback!?</label>
+              <textarea
+                id="feedback"
+                name="feedback"
+                rows="4"
+                placeholder="Aur Bhai kuch Bolna Hai..?"
+              ></textarea>
+            </div>
+          </fieldset>
+
+          <div class="submit-wrapper">
+            <button type="submit">Submit Survey</button>
+          </div>
+
+          <a
+            href="https://www.instagram.com/unknown.d_p?igsh=MWc1eWcwMTYzOWU5Mg=="
+            class="social-link"
+          >
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              width="24"
+              height="24"
+              viewBox="0 0 24 24"
+              fill="currentcolor"
+              role="img"
+              aria-labelledby="instagramIconTitle"
+            >
+              <title id="instagramIconTitle">instagram</title>
+              <path
+                d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.28.058 1.688.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.162 6.162 6.162 6.162-2.759 6.162-6.162-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4s1.791-4 4-4 4 1.79 4 4-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.441 1.441 1.441 1.441-.645 1.441-1.441-.645-1.44-1.441-1.44z"
+              />
+            </svg>
+            <span id="instagramuser">@unknown.d_p</span>
+          </a>
+          <!--end -->
+        </form>
+
+        <div id="successMessage" class="hidden">
+          <h2>Thank You!!</h2>
+          <p>Your survey has been submitted successfully🫡.</p>
+        </div>
+      </div>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
